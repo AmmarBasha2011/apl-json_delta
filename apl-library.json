@@ -1,0 +1,20 @@
+{
+  "name": "json_delta",
+  "package": "json-delta",
+  "version": "1.0.0",
+  "title": "مكتبة json_delta — مكتبة json_delta للغة APL للغة APL",
+  "description": "مكتبة json_delta للغة APL. كلمات عربية للغة APL تلف حزمة json_delta.",
+  "entry": "json_delta_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "json-delta"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "json_delta"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-json_delta"
+}
